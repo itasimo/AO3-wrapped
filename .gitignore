@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Output
+ao3_wrapped_output/
+*.png
+
+# Environment & Config
+.env
+config.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Font files (optional - user downloads)
+*.ttf
+*.otf
+*.zip
+
+# Personal config (contains cookies)
+ao3-wrapped.js.bak
+config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Package lock (optional - some prefer to exclude)
+package-lock.json

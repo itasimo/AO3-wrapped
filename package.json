@@ -1,0 +1,29 @@
+{
+  "name": "ao3-wrapped",
+  "version": "1.0.0",
+  "description": "Generate your AO3 reading statistics wrapped for the year",
+  "main": "ao3-wrapped.js",
+  "scripts": {
+    "start": "node ao3-wrapped.js",
+    "setup": "node setup.js",
+    "images": "node generate-images.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ao3",
+    "archiveofourown",
+    "wrapped",
+    "statistics"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "cli-progress": "^3.12.0",
+    "js-yaml": "^4.1.1",
+    "node-fetch": "^2.7.0"
+  },
+  "optionalDependencies": {
+    "canvas": "^2.11.2"
+  }
+}

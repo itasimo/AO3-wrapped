@@ -1,0 +1,41 @@
+# AO3 Wrapped Configuration File
+# Copy this file to config.yaml and fill in your values
+
+# Please enter your username in between the quotation marks. Do NOT remove the quotation marks!
+username: "YOUR_AO3_USERNAME"
+
+# Please change to the current year as needed.
+# If you want to see your wrapped from a previous/non-current year, you MUST also change 'startPage' below!
+wrappedYear: 2025
+
+# OPTIONAL, DON'T CHANGE OTHERWISE - this is only if you want your wrapped from a previous year, like 2024.
+# If so, please set this to the page in your history where works from your chosen year (for example, 2024) begin appearing.
+startPage: 1
+
+# OPTIONAL - change wait time (in seconds)
+waitTime: 120
+
+# Number of pages to fetch simultaneously (recommended: 5)
+batchSize: 5
+
+# Delay between batches in milliseconds (recommended: 2000)
+batchDelay: 2000
+
+# Please enter your cookie values in between the quotation marks. Do NOT remove the quotation marks!
+# AO3 cookies (see README for how to get these from your browser)
+cookies:
+  __cf_bm: "YOUR_CF_BM_COOKIE"
+  _cfuvid: "YOUR_CFUVID_COOKIE"
+  _otwarchive_session: "YOUR_OTWARCHIVE_SESSION_COOKIE"
+  cf_clearance: ""  # If you don't have a cf_clearance value, just leave it blank.
+
+# OPTIONAL - fic titles to exclude (example format: ["Title 1", "Title 2"])
+ficsToExclude: []
+
+# OPTIONAL - same but for authors
+authorsToExclude: []
+
+# Font settings (optional)
+# Path to custom font file relative to project root
+# Default: fonts/LeagueSpartan-Bold.ttf
+fontPath: "fonts/LeagueSpartan-Bold.ttf"
